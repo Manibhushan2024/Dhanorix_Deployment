@@ -12,28 +12,28 @@ export function CoreOfferingsSection() {
             description:
                 "End-to-end web and mobile development with modern tech stacks",
             icon: "/images/icons/digital-services.png",
-            href: "/services/digital-services",
+            href: "/services/web-development",
         },
         {
             title: "Product Engineering",
             description:
                 "Custom software solutions built for scale and performance",
             icon: "/images/icons/product-engineering.png",
-            href: "/services/product-engineering",
+            href: "/services/custom-software",
         },
         {
             title: "AI & Deep Tech",
             description:
                 "Machine learning, computer vision, and intelligent automation",
             icon: "/images/icons/ai-deeptech.png",
-            href: "/services/ai-deeptech",
+            href: "/services/custom-software",
         },
         {
             title: "MSME & Automation",
             description:
                 "Digital transformation solutions for small and medium businesses",
             icon: "/images/icons/msme-automation.png",
-            href: "/services/msme-automation",
+            href: "/services/msme",
         },
     ];
 
