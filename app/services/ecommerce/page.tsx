@@ -116,7 +116,7 @@ export default function EcommercePage() {
                                 Ready to Sell Online?
                             </h2>
                             <p className="text-lg text-white/90 mb-8">
-                                Let's build an e-commerce platform that converts visitors into customers
+                                Let&apos;s build an e-commerce platform that converts visitors into customers
                             </p>
                             <Button
                                 asChild

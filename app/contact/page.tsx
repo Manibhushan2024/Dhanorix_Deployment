@@ -99,7 +99,7 @@ export default function ContactPage() {
                                 </span>
                             </h1>
                             <p className="text-xl text-gray-300 mb-8">
-                                Let's discuss how we can help transform your business with technology
+                                Let&apos;s discuss how we can help transform your business with technology
                             </p>
                         </div>
                     </div>
@@ -205,7 +205,7 @@ export default function ContactPage() {
 
                                     {status === "success" && (
                                         <p className="text-green-500 text-sm text-center">
-                                            Successfully sent! We'll get back to you soon.
+                                            Successfully sent! We&apos;ll get back to you soon.
                                         </p>
                                     )}
                                     {status === "error" && (
@@ -222,7 +222,7 @@ export default function ContactPage() {
                                     Contact Information
                                 </h2>
                                 <p className="text-gray-300 mb-8">
-                                    Have a question or want to discuss a project? We're here to help!
+                                    Have a question or want to discuss a project? We&apos;re here to help!
                                 </p>
 
                                 <div className="space-y-6 mb-8">

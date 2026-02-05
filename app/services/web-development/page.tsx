@@ -155,7 +155,7 @@ export default function WebDevelopmentPage() {
                                 Ready to Build Your Website?
                             </h2>
                             <p className="text-lg text-white/90 mb-8">
-                                Let's discuss your project and create something amazing together
+                                Let&apos;s discuss your project and create something amazing together
                             </p>
                             <Button
                                 asChild

@@ -54,7 +54,7 @@ export default function WorkPage() {
                                 </span>
                             </h1>
                             <p className="text-xl text-gray-300 mb-8">
-                                Real projects, real results. See how we've helped businesses transform digitally.
+                                Real projects, real results. See how we&apos;ve helped businesses transform digitally.
                             </p>
                         </div>
                     </div>
@@ -144,7 +144,7 @@ export default function WorkPage() {
                                 Ready to Start Your Project?
                             </h2>
                             <p className="text-gray-300 mb-8">
-                                Let's create something amazing together
+                                Let&apos;s create something amazing together
                             </p>
                             <Link
                                 href="/contact"

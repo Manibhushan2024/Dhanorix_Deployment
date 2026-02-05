@@ -52,7 +52,7 @@ export default function AboutPage() {
                                 </span>
                             </h1>
                             <p className="text-xl text-gray-300 mb-8">
-                                We're a team of passionate developers, designers, and strategists building digital products that scale
+                                We&apos;re a team of passionate developers, designers, and strategists building digital products that scale
                             </p>
                         </div>
                     </div>
@@ -215,7 +215,7 @@ export default function AboutPage() {
                     <div className="container mx-auto px-4 sm:px-6 lg:px-8">
                         <div className="max-w-3xl mx-auto text-center bg-gradient-to-r from-[#7042f8] to-[#00c6ff] rounded-2xl p-12">
                             <h2 className="text-3xl md:text-4xl font-outfit font-bold text-white mb-4">
-                                Let's Work Together
+                                Let&apos;s Work Together
                             </h2>
                             <p className="text-lg text-white/90 mb-8">
                                 Ready to transform your business with technology?

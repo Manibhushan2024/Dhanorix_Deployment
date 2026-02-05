@@ -146,7 +146,7 @@ export default function MobileAppsPage() {
                                 Ready to Launch Your Mobile App?
                             </h2>
                             <p className="text-lg text-white/90 mb-8">
-                                Let's turn your app idea into reality with our expert development team
+                                Let&apos;s turn your app idea into reality with our expert development team
                             </p>
                             <Button
                                 asChild

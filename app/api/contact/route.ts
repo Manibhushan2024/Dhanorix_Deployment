@@ -11,8 +11,7 @@ export async function POST(req: Request) {
             from: "Dhanoryx Contact <onboarding@resend.dev>",
             to: ["manibhushank437@gmail.com"],
             subject: `New Contact Form Submission: ${subject}`,
-            reply_to: email,
-            content: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
+            replyTo: email,
             html: `
         <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #eee; border-radius: 10px;">
           <h2 style="color: #7042f8;">New Contact Form Submission</h2>

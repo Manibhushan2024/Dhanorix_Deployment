@@ -120,7 +120,7 @@ export default function MSMEPage() {
                                 Ready to Automate Your Business?
                             </h2>
                             <p className="text-lg text-white/90 mb-8">
-                                Let's streamline your operations and boost productivity
+                                Let&apos;s streamline your operations and boost productivity
                             </p>
                             <Button
                                 asChild

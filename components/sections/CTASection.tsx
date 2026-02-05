@@ -20,7 +20,7 @@ export function CTASection() {
                             Ready to Transform Your Business?
                         </h2>
                         <p className="text-lg md:text-xl text-white/90 mb-8">
-                            Let's discuss how we can help you build scalable digital products
+                            Let&apos;s discuss how we can help you build scalable digital products
                             that drive real results.
                         </p>
 

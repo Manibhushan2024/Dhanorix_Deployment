@@ -117,7 +117,7 @@ export default function CustomSoftwarePage() {
                                 Need Custom Software?
                             </h2>
                             <p className="text-lg text-white/90 mb-8">
-                                Let's build a solution perfectly tailored to your business requirements
+                                Let&apos;s build a solution perfectly tailored to your business requirements
                             </p>
                             <Button
                                 asChild
